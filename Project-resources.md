@@ -6,6 +6,6 @@
 * [Ensembl REST API endpoints](http://rest.ensembl.org/)
 * [European Molecular Biology Laboratory](http://www.ebi.ac.uk/)
 
-**Biopython **
+**Biopython**
 * [Boppython wiki](http://biopython.org/wiki/Main_Page)
 * [Biopython GitHub repository](https://github.com/biopython/biopython)
