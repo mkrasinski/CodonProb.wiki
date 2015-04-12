@@ -4,3 +4,8 @@
 **Ensembl references**
 * [Ensembl project website](http://www.ensembl.org/index.html)
 * [Ensembl REST API endpoints](http://rest.ensembl.org/)
+* [European Molecular Biology Laboratory](http://www.ebi.ac.uk/)
+
+**Biopython **
+* [Boppython wiki](http://biopython.org/wiki/Main_Page)
+* [Biopython GitHub repository](https://github.com/biopython/biopython)
