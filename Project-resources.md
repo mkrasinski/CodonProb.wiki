@@ -9,3 +9,10 @@
 **Biopython**
 * [Boppython wiki](http://biopython.org/wiki/Main_Page)
 * [Biopython GitHub repository](https://github.com/biopython/biopython)
+
+**R**
+* [The R Project for Statistical Computing](http://www.r-project.org/)
+
+**Bioconductor**
+* [Bioconductor Home Page](http://www.bioconductor.org/)
+* [R & Bioconductor Manual](http://manuals.bioinformatics.ucr.edu/home/R_BioCondManual)
